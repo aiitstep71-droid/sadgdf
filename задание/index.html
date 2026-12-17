@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHOP.CO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <header class="header">
+    <div class="promo-bar" id="promoBar">
+      <div class="container promo-inner">
+        <p>Sign up and get 20% off to your first order. <a href="#newsletter">Sign Up Now</a></p>
+        <button class="promo-close" id="closePromo" aria-label="Закрыть">&times;</button>
+      </div>
+    </div>
+
+    <div class="container navbar">
+      <a href="#top" class="logo">SHOP.CO</a>
+
+      <nav class="nav">
+        <ul class="nav-list">
+          <li class="dropdown">
+            <a href="#new-arrivals">Shop &#9662;</a>
+            <ul class="dropdown-menu">
+              <li><a href="#new-arrivals">New Arrivals</a></li>
+              <li><a href="#top-selling">Top Selling</a></li>
+              <li><a href="#styles">Dress Style</a></li>
+            </ul>
+          </li>
+          <li><a href="#top-selling">On Sale</a></li>
+          <li><a href="#new-arrivals">New Arrivals</a></li>
+          <li><a href="#brands">Brands</a></li>
+        </ul>
+      </nav>
+
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search for products...">
+      </div>
+
+      <div class="header-icons">
+        <a href="#new-arrivals" class="icon-btn" aria-label="Корзина">
+          &#128722;
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+        <a href="#newsletter" class="icon-btn" aria-label="Профиль">&#128100;</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>FIND CLOTHES THAT MATCHES YOUR STYLE</h1>
+          <p>Browse through our diverse range of meticulously crafted garments, designed to bring out your individuality and cater to your sense of style.</p>
+          <a href="#new-arrivals" class="btn btn-dark">Shop Now</a>
+
+          <div class="stats">
+            <div class="stat">
+              <strong>200+</strong>
+              <span>International Brands</span>
+            </div>
+            <div class="stat">
+              <strong>2,000+</strong>
+              <span>High-Quality Products</span>
+            </div>
+            <div class="stat">
+              <strong>30,000+</strong>
+              <span>Happy Customers</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <span class="star star-big">&#10022;</span>
+          <span class="star star-small">&#10022;</span>
+          <img src="images/hero.jpg" alt="SHOP.CO collection">
+        </div>
+      </div>
+    </section>
+
+    <section class="brands" id="brands">
+      <div class="container brands-list">
+        <span>VERSACE</span>
+        <span>ZARA</span>
+        <span>GUCCI</span>
+        <span>PRADA</span>
+        <span>Calvin Klein</span>
+      </div>
+    </section>
+
+    <div class="catalog-wrapper">
+      <nav class="sticky-menu">
+        <div class="container sticky-inner">
+          <a href="#new-arrivals" class="pill active">New Arrivals</a>
+          <a href="#top-selling" class="pill">Top Selling</a>
+          <a href="#styles" class="pill">Dress Style</a>
+          <a href="#reviews" class="pill">Reviews</a>
+        </div>
+      </nav>
+
+      <section class="products-section" id="new-arrivals">
+        <div class="container">
+          <h2 class="section-title">NEW ARRIVALS</h2>
+
+          <div class="products-grid">
+            <article class="product-card" data-name="T-shirt with Tape Details">
+              <div class="product-img-wrap">
+                <span class="badge badge-new">NEW</span>
+                <button class="fav-btn" aria-label="В избранное">&#9825;</button>
+                <img src="images/tshirt-black.jpg" alt="T-shirt with Tape Details">
+              </div>
+              <h3>T-shirt with Tape Details</h3>
+              <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>4.5/5</span></p>
+              <div class="price-row">
+                <span class="price">$120</span>
+                <button class="add-cart-btn">+ В корзину</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-name="Skinny Fit Jeans">
+              <div class="product-img-wrap">
+                <span class="badge badge-sale">-20%</span>
+                <button class="fav-btn" aria-label="В избранное">&#9825;</button>
+                <img src="images/jeans-blue.jpg" alt="Skinny Fit Jeans">
+              </div>
+              <h3>Skinny Fit Jeans</h3>
+              <p class="rating">&#9733;&#9733;&#9733;&#9734;&#9734; <span>3.5/5</span></p>
+              <div class="price-row">
+                <span class="price">$240</span>
+                <span class="old-price">$260</span>
+                <button class="add-cart-btn">+ В корзину</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-name="Checkered Shirt">
+              <div class="product-img-wrap">
+                <button class="fav-btn" aria-label="В избранное">&#9825;</button>
+                <img src="images/shirt-checkered.jpg" alt="Checkered Shirt">
+              </div>
+              <h3>Checkered Shirt</h3>
+              <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>4.5/5</span></p>
+              <div class="price-row">
+                <span class="price">$180</span>
+                <button class="add-cart-btn">+ В корзину</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-name="Sleeve Striped T-shirt">
+              <div class="product-img-wrap">
+                <span class="badge badge-sale">-30%</span>
+                <button class="fav-btn" aria-label="В избранное">&#9825;</button>
+                <img src="images/tshirt-striped.jpg" alt="Sleeve Striped T-shirt">
+              </div>
+              <h3>Sleeve Striped T-shirt</h3>
+              <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>4.5/5</span></p>
+              <div class="price-row">
+                <span class="price">$130</span>
+                <span class="old-price">$160</span>
+                <button class="add-cart-btn">+ В корзину</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="center-btn">
+            <a href="#top-selling" class="btn btn-outline">View All</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="container"><div class="divider"></div></div>
+
+      <section class="products-section" id="top-selling">
+        <div class="container">
+          <h2 class="section-title">TOP SELLING</h2>
+
+          <div class="products-grid">
+            <article class="product-card" data-name="Vertical Striped Shirt">
+              <div class="product-img-wrap">
+                <span class="badge badge-sale">-20%</span>
+                <button class="fav-btn" aria-label="В избранное">&#9825;</button>
+                <img src="images/shirt-green.jpg" alt="Vertical Striped Shirt">
+              </div>
+              <h3>Vertical Striped Shirt</h3>
+              <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>5.0/5</span></p>
+              <div class="price-row">
+                <span class="price">$212</span>
+                <span class="old-price">$232</span>
+                <button class="add-cart-btn">+ В корзину</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-name="Courage Graphic T-shirt">
+              <div class="product-img-wrap">
+                <button class="fav-btn" aria-label="В избранное">&#9825;</button>
+                <img src="images/tshirt-orange.jpg" alt="Courage Graphic T-shirt">
+              </div>
+              <h3>Courage Graphic T-shirt</h3>
+              <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>4.0/5</span></p>
+              <div class="price-row">
+                <span class="price">$145</span>
+                <button class="add-cart-btn">+ В корзину</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-name="Loose Fit Bermuda Shorts">
+              <div class="product-img-wrap">
+                <button class="fav-btn" aria-label="В избранное">&#9825;</button>
+                <img src="images/shorts-blue.jpg" alt="Loose Fit Bermuda Shorts">
+              </div>
+              <h3>Loose Fit Bermuda Shorts</h3>
+              <p class="rating">&#9733;&#9733;&#9733;&#9734;&#9734; <span>3.0/5</span></p>
+              <div class="price-row">
+                <span class="price">$80</span>
+                <button class="add-cart-btn">+ В корзину</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-name="Faded Skinny Jeans">
+              <div class="product-img-wrap">
+                <button class="fav-btn" aria-label="В избранное">&#9825;</button>
+                <img src="images/jeans-dark.jpg" alt="Faded Skinny Jeans">
+              </div>
+              <h3>Faded Skinny Jeans</h3>
+              <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>4.5/5</span></p>
+              <div class="price-row">
+                <span class="price">$210</span>
+                <button class="add-cart-btn">+ В корзину</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="center-btn">
+            <a href="#styles" class="btn btn-outline">View All</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="styles-section" id="styles">
+      <div class="container">
+        <div class="styles-box">
+          <h2 class="section-title">BROWSE BY DRESS STYLE</h2>
+
+          <div class="styles-grid">
+            <a href="#new-arrivals" class="style-card narrow">
+              <span>Casual</span>
+              <img src="images/style-casual.jpg" alt="Casual">
+            </a>
+            <a href="#new-arrivals" class="style-card wide">
+              <span>Formal</span>
+              <img src="images/style-formal.jpg" alt="Formal">
+            </a>
+            <a href="#new-arrivals" class="style-card wide">
+              <span>Party</span>
+              <img src="images/style-party.jpg" alt="Party">
+            </a>
+            <a href="#new-arrivals" class="style-card narrow">
+              <span>Gym</span>
+              <img src="images/style-gym.jpg" alt="Gym">
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews-section" id="reviews">
+      <div class="container">
+        <h2 class="section-title title-left">OUR HAPPY CUSTOMERS</h2>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h3>Sarah M. <span class="verified">&#10004;</span></h3>
+            <p>"I'm blown away by the quality and style of the clothes I received from SHOP.CO. Every piece I've bought has exceeded my expectations."</p>
+          </article>
+
+          <article class="review-card">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h3>Alex K. <span class="verified">&#10004;</span></h3>
+            <p>"Finding clothes that align with my personal style used to be a challenge until I discovered SHOP.CO. The range of options is remarkable."</p>
+          </article>
+
+          <article class="review-card">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h3>James L. <span class="verified">&#10004;</span></h3>
+            <p>"As someone who's always on the lookout for unique fashion pieces, I'm thrilled to have stumbled upon SHOP.CO. Always on-point with trends."</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter-wrap" id="newsletter">
+      <div class="container">
+        <div class="newsletter-box">
+          <h2>STAY UPTO DATE ABOUT OUR LATEST OFFERS</h2>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="emailInput" placeholder="Enter your email address" required>
+            <button type="submit" class="btn btn-white">Subscribe to Newsletter</button>
+            <p class="form-msg" id="formMsg"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="#top" class="logo">SHOP.CO</a>
+          <p>We have clothes that suits your style and which you're proud to wear. From women to men.</p>
+        </div>
+
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#top">About</a></li>
+            <li><a href="#top">Features</a></li>
+            <li><a href="#top">Works</a></li>
+            <li><a href="#top">Career</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="#top">Customer Support</a></li>
+            <li><a href="#top">Delivery Details</a></li>
+            <li><a href="#top">Terms &amp; Conditions</a></li>
+            <li><a href="#top">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>FAQ</h4>
+          <ul>
+            <li><a href="#top">Account</a></li>
+            <li><a href="#top">Manage Deliveries</a></li>
+            <li><a href="#top">Orders</a></li>
+            <li><a href="#top">Payments</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#new-arrivals">New Arrivals</a></li>
+            <li><a href="#top-selling">Top Selling</a></li>
+            <li><a href="#styles">Dress Style</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>SHOP.CO &copy; 2000–2026, All Rights Reserved</p>
+        <div class="payments">
+          <span>VISA</span>
+          <span>Mastercard</span>
+          <span>PayPal</span>
+          <span>Apple Pay</span>
+          <span>G Pay</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#top" class="back-to-top" aria-label="Наверх">&uarr; Наверх</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
